@@ -5,7 +5,7 @@ metadata:
   labels:
     app: demo-web
 spec:
-  replicas: 1
+  replicas: 2
   selector:
     matchLabels:
       app: demo-web
@@ -21,7 +21,7 @@ spec:
             - containerPort: 80
           env:
             - name: APP_VERSION
-              value: "1.0.0"
+              value: "1.2.0-skorobagatko"
           command: ["/bin/sh", "-c"]
           args:
             - |
